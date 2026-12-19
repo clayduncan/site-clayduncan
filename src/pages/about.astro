@@ -57,8 +57,11 @@ const schema = [
         Princeton Mortgage. He helps homebuyers, REALTORS®, and loan officers
         make better decisions when the next step needs to be clear.
       </p>
-      <div class="hero-actions" aria-label="About page actions">
-        <a class="button button-primary" href={site.schedulingUrl}>Chat with Clay</a>
+      <div class="hero-actions about-actions" aria-label="About page actions">
+        <a class="button apply-link" href={site.applicationUrl}>
+          Apply with Clay <span aria-hidden="true">→</span>
+        </a>
+        <a class="button button-secondary" href={site.schedulingUrl}>Chat with Clay</a>
         <a class="button button-secondary" href={site.phoneHref}>Call Clay</a>
         <a class="button button-secondary" href="/reviews/">Read reviews</a>
       </div>
@@ -328,3 +331,38 @@ const schema = [
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .about-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .about-actions .apply-link {
+    gap: 0.4rem;
+    background: var(--color-lime);
+    color: var(--color-navy);
+  }
+
+  .about-actions .apply-link:hover {
+    background: var(--color-white);
+  }
+
+  @media (min-width: 981px) {
+    .about-actions {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1180px) {
+    .about-actions {
+      grid-template-columns: 1.4fr 1.15fr 0.9fr 1.1fr;
+      gap: 0.75rem;
+    }
+
+    .about-actions .button {
+      padding-inline: 0.25rem;
+    }
+  }
+</style>
