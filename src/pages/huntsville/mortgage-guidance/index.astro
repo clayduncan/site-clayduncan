@@ -107,17 +107,24 @@ const schema = [
 >
   <section class="hero-section landing-hero va-landing-hero" aria-labelledby="mortgage-hub-heading">
     <div class="hero-copy">
-      <p class="eyebrow">Mortgage Hub</p>
-      <h1 id="mortgage-hub-heading">Start with the mortgage path that matches the decision in front of you.</h1>
+      <p class="eyebrow">Huntsville &amp; North Alabama</p>
+      <h1 id="mortgage-hub-heading">Find the right mortgage for your next home.</h1>
       <p class="hero-lede">
-        Clay Duncan helps Huntsville, Madison, Redstone Arsenal, and North
-        Alabama buyers clarify the right next step for VA loans, jumbo
-        purchases, medical professional mortgage options, and complex mortgage
-        questions before the pressure of an offer or closing timeline.
+        Ready to apply? Start your application with Clay Duncan. Still weighing
+        your options? Talk with Clay about your budget, loan options, and
+        timeline before you make an offer.
       </p>
       <div class="hero-actions" aria-label="Mortgage guidance actions">
-        <a class="button button-primary" href={site.schedulingUrl}>Talk through your scenario</a>
-        <a class="button button-secondary" href={site.applicationUrl}>Start a loan application</a>
+        <a class="button apply-link" href={site.applicationUrl}>
+          Apply with Clay <span aria-hidden="true">→</span>
+        </a>
+        <a class="button button-secondary" href={site.schedulingUrl}>Chat with Clay</a>
+        <a class="button button-secondary" href={site.phoneHref}>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 3h5l2 5-3 3q2 4 6 6l3-3 5 2v5C11 22 2 13 3 3Z" />
+          </svg>
+          Call Clay
+        </a>
       </div>
       <div class="hero-path-grid" aria-label="Mortgage guidance paths">
         <a href="/huntsville/va-loans/">
@@ -229,3 +236,30 @@ const schema = [
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .hero-actions .button {
+    gap: 0.5rem;
+  }
+
+  .hero-actions .apply-link {
+    background: var(--color-lime);
+    color: var(--color-navy);
+  }
+
+  .hero-actions .apply-link:hover {
+    background: var(--color-white);
+  }
+
+  @media (min-width: 981px) {
+    .hero-actions {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .hero-actions .button {
+      padding-inline: 0.25rem;
+    }
+  }
+</style>
