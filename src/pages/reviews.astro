@@ -49,7 +49,10 @@ const schema = [
           first conversation through closing.
         </p>
         <div class="hero-actions" aria-label="Review page actions">
-          <a class="button button-primary" href={site.schedulingUrl}>Chat with Clay</a>
+          <a class="button apply-link" href={site.applicationUrl}>
+            Apply with Clay <span aria-hidden="true">→</span>
+          </a>
+          <a class="button button-secondary" href={site.schedulingUrl}>Chat with Clay</a>
           {
             googleBusinessProfileUrl && (
               <a
@@ -203,3 +206,32 @@ const schema = [
     }
   </section>
 </BaseLayout>
+
+<style>
+  .hero-actions {
+    display: grid;
+    align-items: stretch;
+  }
+
+  .hero-actions .apply-link {
+    gap: 0.5rem;
+    background: var(--color-lime);
+    color: var(--color-navy);
+  }
+
+  .hero-actions .apply-link:hover {
+    background: var(--color-white);
+  }
+
+  @media (min-width: 981px) {
+    .hero-actions {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .hero-actions .button {
+      padding-inline: 0.25rem;
+      font-size: clamp(0.875rem, 1.4vw, 0.95rem);
+    }
+  }
+</style>
