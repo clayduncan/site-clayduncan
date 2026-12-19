@@ -129,6 +129,9 @@ const schema = [
         </p>
       </div>
       <div class="event-stack" aria-label="Upcoming events">
+        {upcomingEvents.length === 0 && (
+          <p>No upcoming sessions are listed. <a href="#past-events-heading">Browse recent training recaps</a>.</p>
+        )}
         {
           upcomingEvents.map((event) => (
             <article class="event-card event-card-featured event-card-upcoming" id={getEventAnchorId(event)}>

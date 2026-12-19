@@ -231,9 +231,9 @@ export const events: EventItem[] = [
     },
     format: 'in-person',
     audience: 'REALTORS®',
-    status: 'upcoming',
+    status: 'past',
     summary:
-      'AI is changing how real estate gets done, and it is moving fast. Join Clay and Levi Duncan for a new way to see your business and your time, and learn how an AI helper can save you hours every week. This talk is not a tech class.',
+      'Clay and Levi Duncan showed Huntsville REALTORS® how a personal AI assistant can help with everyday real estate tasks. They walked through a typical day and discussed which tasks agents could delegate and which needed their personal attention.',
     takeaways: [
       'A clear picture of how fast AI is changing real estate and lending',
       'Why the agents who adopt it early will pull ahead',
