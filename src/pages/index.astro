@@ -63,10 +63,11 @@ const schema = [...homePageSchema, createFaqJsonLd(homepageFaqs)];
         results.
       </p>
       <div class="hero-actions" aria-label="Primary actions">
-        <a class="button button-primary" href="/huntsville/mortgage-guidance/"
-          >Start with mortgage guidance</a
-        >
+        <a class="button apply-link" href={site.applicationUrl}>
+          Apply with Clay <span aria-hidden="true">→</span>
+        </a>
         <a class="button button-secondary" href={site.schedulingUrl}>Chat with Clay</a>
+        <a class="guidance-link" href="/huntsville/mortgage-guidance/">Mortgage guidance</a>
       </div>
       <dl class="proof-strip" aria-label="Clay Duncan credibility highlights">
         <div>
@@ -223,3 +224,27 @@ const schema = [...homePageSchema, createFaqJsonLd(homepageFaqs)];
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .hero-actions .apply-link {
+    gap: 0.5rem;
+    background: var(--color-lime);
+    color: var(--color-navy);
+  }
+
+  .hero-actions .apply-link:hover {
+    background: var(--color-white);
+  }
+
+  .guidance-link {
+    color: var(--color-white);
+    font-weight: 750;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    padding-block: 0.8rem;
+  }
+
+  .guidance-link:hover {
+    color: var(--color-lime);
+  }
+</style>
